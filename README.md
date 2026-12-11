@@ -39,7 +39,7 @@
 **[`^        назад        ^`](#start)**
 - Linux — [линукспобеда.рф](http://линукспобеда.рф) (non-successful exit code)
 - Arch Linux — [арчпобеда.рф](http://арчпобеда.рф)
-- Gentoo Linux — [гентупобеда.рф](http://гентупобеда.рф) (not resolved)
+- Gentoo Linux — [гентупобеда.рф](http://гентупобеда.рф)
 - Yocto Linux — [йоктопобеда.рф](http://йоктопобеда.рф) (not resolved)
 - Nix — [никспобеда.рф](http://никспобеда.рф)
 - Kali — [калипобеда.рф](http://калипобеда.рф)
