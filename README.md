@@ -38,7 +38,7 @@
 ## <a name="linux"></a>Линуксовая победа
 **[`^        назад        ^`](#start)**
 - Linux — [линукспобеда.рф](http://линукспобеда.рф) (non-successful exit code)
-- Arch Linux — [арчпобеда.рф](http://арчпобеда.рф)
+- Arch Linux — [арчпобеда.рф](http://арчпобеда.рф) (non-successful exit code)
 - Gentoo Linux — [гентупобеда.рф](http://гентупобеда.рф)
 - Yocto Linux — [йоктопобеда.рф](http://йоктопобеда.рф) (not resolved)
 - Nix — [никспобеда.рф](http://никспобеда.рф)
